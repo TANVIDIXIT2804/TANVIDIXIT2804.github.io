@@ -1,21 +1,20 @@
-# Tanvi Dixit — Personal Site
+# Tanvi Dixit · personal site
 
-Final responsive version.
+Live at https://tanvidixit2804.github.io/
 
-## Included
-- `index.html`
-- `style.css`
-- `script.js`
-- `assets/profile.jpg`
-- `assets/tanvi_resume.pdf`
+Single static page: no build step. GitHub Pages deploys it automatically
+(`.github/workflows/static.yml`) on every push to `main`.
 
-## Design
-Editorial personal-site direction: warm paper, charcoal typography, Playfair Display + DM Sans + DM Mono, restrained green/yellow/red accents, subtle paper texture, and small comic/editorial details.
+## Files
+- `index.html`: all content
+- `style.css`: all styling (tokens at the top)
+- `script.js`: nav highlight, mobile menu, photo filters and photo viewer
+- `assets/profile.jpg`: hero photo
+- `assets/tanvi_resume.pdf`: public résumé (no phone number or home address)
+- `assets/photos/`: Outdoors gallery photos (resized, location data removed)
 
-## Responsive behavior
-The layout is intentionally composed for desktop, laptop/tablet, and mobile rather than simply shrinking one layout into another. Typography uses controlled `clamp()` scales and the multi-column sections stack cleanly on smaller screens.
-
-## Content
-The page keeps the agreed V3 narrative and copy. Barclays references remain intentionally high-level and do not expose internal project names or confidential details.
-
-No build step is required for GitHub Pages.
+## Adding a photo to Outdoors
+1. Resize to about 1400px on the long side and add it to `assets/photos/`.
+2. In `index.html`, copy one `<figure class="snap">` block inside `<div class="snaps">`.
+3. Change the `src`, `width`/`height`, `alt`, the place in `<small>` and the caption in `<span>`.
+4. Set `data-cat` to `high`, `water`, `sky` or `moments` so the filters pick it up.

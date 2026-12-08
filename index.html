@@ -3,11 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tanvi Dixit</title>
-<meta name="description" content="Tanvi Dixit: markets, matches, people and puzzles. FX analytics at Barclays, IIT Gandhinagar, tennis.">
+<title>Tanvi Dixit · Markets, matches, people, puzzles</title>
+<meta name="description" content="Tanvi Dixit: FX analytics at Barclays, IIT Gandhinagar chemical engineer, tennis player and outdoor person, based in Mumbai.">
+<meta name="author" content="Tanvi Dixit">
+<meta name="theme-color" content="#f3efe6">
+<link rel="canonical" href="https://tanvidixit2804.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23d9e64a' stroke='%231c1c19' stroke-width='4'/%3E%3Cpath d='M12 18c14 6 14 22 0 28M52 18c-14 6-14 22 0 28' fill='none' stroke='%231c1c19' stroke-width='4'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tanvidixit2804.github.io/">
 <meta property="og:title" content="Tanvi Dixit">
-<meta property="og:description" content="One person, many kinds of problems.">
-<meta property="og:image" content="assets/profile.jpg">
+<meta property="og:description" content="I’m a full-time problem solver. Markets, matches, people, puzzles.">
+<meta property="og:image" content="https://tanvidixit2804.github.io/assets/profile.jpg">
+<meta property="og:image:alt" content="Tanvi Dixit in New York">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
@@ -17,12 +25,14 @@
 
 <header class="nav">
   <a href="#top" class="brand">TANVI<span>●</span></a>
-  <nav aria-label="Sections">
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav aria-label="Sections" id="site-nav">
     <a href="#room">The room</a>
     <a href="#pressure">Work &amp; play</a>
     <a href="#people">People</a>
     <a href="#lessons">Lessons</a>
     <a href="#little">Little things</a>
+    <a href="#outdoors">Outdoors</a>
     <a href="#contact" class="nav-cta">Say hi</a>
   </nav>
 </header>
@@ -46,7 +56,7 @@
     <span class="note note-b">what now?</span>
     <svg class="scribble" viewBox="0 0 120 60" aria-hidden="true"><path d="M5 40 C 30 5, 60 55, 85 20 S 112 30, 115 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M104 8 L116 11 L110 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <figure class="hero-photo">
-      <img src="assets/profile.jpg" alt="Tanvi Dixit in New York">
+      <img src="assets/profile.jpg" alt="Tanvi Dixit in New York" width="726" height="678" fetchpriority="high">
       <figcaption>NYC · on rotation with the New York desks</figcaption>
     </figure>
   </div>
@@ -133,21 +143,7 @@
     <article class="problem match">
       <div class="problem-head"><b>Matches</b><span>Tennis</span></div>
       <figure class="art art-court">
-        <svg viewBox="0 0 320 190" role="img" aria-label="A tennis court seen from above with a ball's path">
-          <rect x="30" y="20" width="260" height="150" class="court"/>
-          <g class="lines">
-            <rect x="30" y="20" width="260" height="150"/>
-            <line x1="30" x2="290" y1="38" y2="38"/><line x1="30" x2="290" y1="152" y2="152"/>
-            <line x1="160" x2="160" y1="14" y2="176" class="net"/>
-            <line x1="95" x2="95" y1="38" y2="152"/><line x1="225" x2="225" y1="38" y2="152"/>
-            <line x1="95" x2="225" y1="95" y2="95"/>
-          </g>
-          <path d="M60 140 Q 140 40 250 60" class="path"/>
-          <path d="M250 60 Q 190 120 110 128" class="path path2"/>
-          <circle cx="110" cy="128" r="6" class="ball"/>
-          <text x="236" y="52" class="anno">read it</text>
-          <text x="58" y="118" class="anno">adjust</text>
-        </svg>
+        <img src="assets/photos/tennis-court.jpg" width="1400" height="1050" decoding="async" alt="Floodlit hard courts in Mumbai at dusk, balls scattered near the net" loading="lazy">
         <div class="score" aria-label="Score: 0 to 5"><span>TD</span><strong>0</strong><i>vs</i><b>5</b><span>OPP</span></div>
       </figure>
       <h3>Down 0–5.<br>Figure out what changes.</h3>
@@ -246,6 +242,14 @@
       <p>Consistency rarely looks dramatic. That’s probably why it works.</p>
     </article>
   </div>
+  <figure class="clay-quote">
+    <svg class="clay-lines" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 H400 M0 160 H400 M200 40 V160 M60 0 V200 M340 0 V200"/></svg>
+    <blockquote>
+      <p lang="fr">La victoire appartient au plus opiniâtre.</p>
+      <p class="en">Victory belongs to the most tenacious.</p>
+    </blockquote>
+    <figcaption><span class="sport">Roland Garros</span>Written at the French Open, Paris</figcaption>
+  </figure>
   <p class="lessons-end">And then there are the lessons that don’t come with famous names. <span>Those are the ones I use most.</span></p>
 </section>
 
@@ -267,32 +271,159 @@
     </div>
     <div class="little-image">
       <figure class="postcard">
-        <svg viewBox="0 0 300 380" role="img" aria-label="Illustration of Marine Drive at night, the Queen's Necklace of streetlights curving along the sea">
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a3a"/><stop offset=".62" stop-color="#4b3f52"/><stop offset="1" stop-color="#b9714f"/></linearGradient>
-            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a4a"/><stop offset="1" stop-color="#16202b"/></linearGradient>
-          </defs>
-          <rect width="300" height="380" fill="url(#sky)"/>
-          <circle cx="232" cy="72" r="16" fill="#f1e7c4" opacity=".92"/>
-          <g fill="#151c26">
-            <rect x="0" y="170" width="18" height="70"/><rect x="20" y="150" width="22" height="90"/><rect x="44" y="176" width="16" height="64"/><rect x="62" y="138" width="20" height="102"/><rect x="84" y="160" width="26" height="80"/><rect x="112" y="182" width="18" height="58"/><rect x="132" y="168" width="22" height="72"/><rect x="156" y="190" width="20" height="50"/><rect x="178" y="200" width="24" height="40"/><rect x="204" y="208" width="30" height="32"/><rect x="236" y="214" width="64" height="26"/>
-          </g>
-          <g fill="#f3d36b" opacity=".75">
-            <rect x="24" y="160" width="3" height="3"/><rect x="33" y="172" width="3" height="3"/><rect x="66" y="150" width="3" height="3"/><rect x="74" y="166" width="3" height="3"/><rect x="90" y="172" width="3" height="3"/><rect x="100" y="186" width="3" height="3"/><rect x="138" y="180" width="3" height="3"/><rect x="146" y="196" width="3" height="3"/><rect x="186" y="210" width="3" height="3"/><rect x="214" y="218" width="3" height="3"/>
-          </g>
-          <path d="M0 240 H300 V380 H0Z" fill="url(#sea)"/>
-          <path d="M0 236 C 90 236, 170 250, 300 300 L300 312 C 170 262, 90 248, 0 248 Z" fill="#2d2a2a"/>
-          <g class="necklace" fill="#ffd97a"></g>
-          <g stroke="#ffd97a" stroke-opacity=".18" stroke-width="2">
-            <line x1="40" y1="262" x2="40" y2="300"/><line x1="110" y1="270" x2="110" y2="318"/><line x1="180" y1="284" x2="180" y2="340"/><line x1="245" y1="304" x2="245" y2="360"/>
-          </g>
-        </svg>
-        <figcaption>Marine Drive, the Queen’s Necklace</figcaption>
+        <img src="assets/photos/sea-link.jpg" width="1400" height="1050" decoding="async" alt="Pink and violet evening sky over the Mumbai skyline and the Bandra–Worli Sea Link" loading="lazy">
+        <figcaption>Bandra–Worli Sea Link, after the rain</figcaption>
       </figure>
       <div class="sticky">currently:<strong>figuring out<br>what’s next.</strong></div>
     </div>
   </div>
 </section>
+
+<!-- ============ OUTDOORS ============ -->
+<section class="section wrap outdoors" id="outdoors">
+  <div class="section-top"><span>Outdoors</span><i>beach or mountains? yes.</i></div>
+  <div class="outdoors-intro">
+    <div>
+      <h2>15 feet under or<br><em>15,000 feet up.</em></h2>
+      <p>People ask if I’m a beach person or a mountain person. I’m an outdoor person. Take me anywhere. Most of these I clicked myself; a few are moments I’d frame if I had the walls.</p>
+    </div>
+    <ol class="altimeter" aria-label="Elevation log, highest to lowest">
+      <li class="peak"><b>15,000 ft</b><span>still climbing</span></li>
+      <li><b>11,755 ft</b><span>Kedarnath</span></li>
+      <li><b>8,690 ft</b><span>Gulmarg</span></li>
+      <li><b>1,115 ft</b><span>Rishikesh</span></li>
+      <li><b>0 ft</b><span>Mumbai, sea level</span></li>
+      <li class="deep"><b>−15 ft</b><span>under water</span></li>
+    </ol>
+  </div>
+
+  <div class="snap-filters" role="group" aria-label="Filter photos">
+    <button type="button" class="on" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="high" aria-pressed="false">Up high</button>
+    <button type="button" data-filter="water" aria-pressed="false">By the water</button>
+    <button type="button" data-filter="sky" aria-pressed="false">Skies</button>
+    <button type="button" data-filter="moments" aria-pressed="false">Moments</button>
+  </div>
+
+  <div class="snaps">
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Kedarnath · 11,755 ft">
+          <img src="assets/photos/kedarnath.jpg" width="1050" height="1400" decoding="async" alt="The town of Kedarnath in a glacial valley under low clouds, seen from the trail above" loading="lazy">
+        </button>
+        <figcaption><small>Kedarnath · 11,755 ft</small><span>Worth every step up.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="water">
+        <button type="button" class="snap-open" aria-label="Open photo: Rishikesh, on the Ganga">
+          <img src="assets/photos/rishikesh.jpg" width="1050" height="1400" decoding="async" alt="Tanvi leaning on a white railing by the Ganga at sunset, wearing a T-shirt that reads Hang on, let me overthink this" loading="lazy">
+        </button>
+        <figcaption><small>Rishikesh, on the Ganga</small><span>The T-shirt says it all.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Gulmarg">
+          <img src="assets/photos/gulmarg-ski.jpg" width="1050" height="1400" decoding="async" alt="Tanvi on skis on a snowy slope in Gulmarg, grinning and holding both poles out" loading="lazy">
+        </button>
+        <figcaption><small>Gulmarg</small><span>First time on skis. Still upright (for the photo).</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="water">
+        <button type="button" class="snap-open" aria-label="Open photo: Kayaking at sundown">
+          <img src="assets/photos/kayak.jpg" width="1050" height="1400" decoding="async" alt="View from the front of a blue kayak, feet up, paddling toward the setting sun on a calm river" loading="lazy">
+        </button>
+        <figcaption><small>Kayaking at sundown</small><span>Feet up. Sun down.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Pahalgam">
+          <img src="assets/photos/aru-valley.jpg" width="1050" height="1400" decoding="async" alt="Tanvi standing in a wide brown meadow below snow-dusted peaks and pine forest" loading="lazy">
+        </button>
+        <figcaption><small>Pahalgam</small><span>Me, my shadow, and a lot of sky.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="sky">
+        <button type="button" class="snap-open" aria-label="Open photo: Gandhinagar">
+          <img src="assets/photos/mackerel-sky.jpg" width="1050" height="1400" decoding="async" alt="Rippled altocumulus clouds lit gold by the sun over a flat horizon" loading="lazy">
+        </button>
+        <figcaption><small>Gandhinagar</small><span>A mackerel sky. I looked it up.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="moments">
+        <button type="button" class="snap-open" aria-label="Open photo: IITGN convocation, 2024">
+          <img src="assets/photos/convocation.jpg" width="1050" height="1400" decoding="async" alt="Tanvi holding a gold medal between her parents, who hold up her degree and medal certificate" loading="lazy">
+        </button>
+        <figcaption><small>IITGN convocation, 2024</small><span>Gold medal for outdoor sports. Parents prouder than me.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Somewhere in the Himalayas">
+          <img src="assets/photos/snow-trek.jpg" width="1050" height="1400" decoding="async" alt="Tanvi in a blue jacket and cap holding a bamboo walking stick on snow, with a Himalayan range behind" loading="lazy">
+        </button>
+        <figcaption><small>Somewhere in the Himalayas</small><span>Bamboo stick, borrowed confidence.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="water">
+        <button type="button" class="snap-open" aria-label="Open photo: Atal Bridge, Ahmedabad">
+          <img src="assets/photos/atal-bridge.jpg" width="1050" height="1400" decoding="async" alt="A lit-up pink and orange footbridge over the Sabarmati river at night, reflected in the water" loading="lazy">
+        </button>
+        <figcaption><small>Atal Bridge, Ahmedabad</small><span>The Sabarmati, lit up.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Pahalgam">
+          <img src="assets/photos/horse-ride.jpg" width="1050" height="1400" decoding="async" alt="Tanvi riding a chestnut horse over rocky ground in a misty pine forest" loading="lazy">
+        </button>
+        <figcaption><small>Pahalgam</small><span>Let the horse do the overthinking.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="sky">
+        <button type="button" class="snap-open" aria-label="Open photo: 35,000 ft">
+          <img src="assets/photos/plane-wing.jpg" width="1050" height="1400" decoding="async" alt="A plane wing over a snow-capped mountain range and a lake far below" loading="lazy">
+        </button>
+        <figcaption><small>35,000 ft</small><span>Technically still outdoors.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="moments">
+        <button type="button" class="snap-open" aria-label="Open photo: Narendra Modi Stadium · IPL 2024">
+          <img src="assets/photos/ipl-stadium.jpg" width="1400" height="1050" decoding="async" alt="A packed cricket stadium with orange and blue stands during an IPL match" loading="lazy">
+        </button>
+        <figcaption><small>Narendra Modi Stadium · IPL 2024</small><span>A full stadium, one very loud afternoon.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Gulmarg">
+          <img src="assets/photos/gulmarg-arms.jpg" width="1050" height="1400" decoding="async" alt="Tanvi with arms spread wide on a snowy field under a dark sky" loading="lazy">
+        </button>
+        <figcaption><small>Gulmarg</small><span>This is what happy looks like.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="sky">
+        <button type="button" class="snap-open" aria-label="Open photo: IIT Gandhinagar">
+          <img src="assets/photos/iitgn-dusk.jpg" width="1050" height="1400" decoding="async" alt="IIT Gandhinagar campus walkways lit up under an orange dusk sky" loading="lazy">
+        </button>
+        <figcaption><small>IIT Gandhinagar</small><span>Four years of this sky.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="water">
+        <button type="button" class="snap-open" aria-label="Open photo: Pahalgam">
+          <img src="assets/photos/pahalgam-river.jpg" width="1050" height="1400" decoding="async" alt="Tanvi sitting on a boulder beside a clear mountain river lined with pines" loading="lazy">
+        </button>
+        <figcaption><small>Pahalgam</small><span>Quiet water, loud thoughts.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="high">
+        <button type="button" class="snap-open" aria-label="Open photo: Western Ghats, monsoon">
+          <img src="assets/photos/ghats-monsoon.jpg" width="1400" height="1050" decoding="async" alt="Rain-soaked green hills of the Western Ghats with a small town in the valley" loading="lazy">
+        </button>
+        <figcaption><small>Western Ghats, monsoon</small><span>Every shade of green.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="moments">
+        <button type="button" class="snap-open" aria-label="Open photo: Diwali at home">
+          <img src="assets/photos/diwali.jpg" width="1400" height="1344" decoding="async" alt="Tanvi in a saree placing a lit diya beside a colourful peacock rangoli at the front door" loading="lazy">
+        </button>
+        <figcaption><small>Diwali at home</small><span>One more diya, then photos.</span></figcaption>
+      </figure>
+      <figure class="snap" data-cat="sky">
+        <button type="button" class="snap-open" aria-label="Open photo: Night walk">
+          <img src="assets/photos/moon-trees.jpg" width="1050" height="1400" decoding="async" alt="The moon glowing between a pale leafy tree and a dark pine at night" loading="lazy">
+        </button>
+        <figcaption><small>Night walk</small><span>Shot on a phone. The moon cooperated.</span></figcaption>
+      </figure>
+  </div>
+  <p class="snaps-note">More where these came from. The camera roll is mostly sky.</p>
+</section>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lb-close" aria-label="Close">×</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">←</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next photo">→</button>
+</dialog>
 
 <div class="marquee" aria-label="My Mumbai: Marine Drive, Irani cafés, long walks, street food, old favourites, new places">
   <b>My Mumbai</b>
@@ -313,7 +444,7 @@
     <a href="assets/tanvi_resume.pdf" target="_blank" rel="noopener" class="btn btn-line">Résumé ↗</a>
     <a href="https://github.com/tanvidixit2804" target="_blank" rel="noopener" class="btn btn-line">GitHub ↗</a>
   </div>
-  <footer><span>Tanvi Dixit · Mumbai · 2026</span><a href="#top">Back to top ↑</a></footer>
+  <footer><span>Tanvi Dixit · Mumbai · <span id="year">2026</span></span><a href="#top">Back to top ↑</a></footer>
 </section>
 
 </main>
